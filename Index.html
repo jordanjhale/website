@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Jordan J. Hale | Governmental Relations &amp; Legal Counsel</title>
+  <meta name="description" content="Austin-based attorney offering governmental relations, strategic engagement, and legal counsel, with senior experience in Texas state government.">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jordan J. Hale | Governmental Relations &amp; Legal Counsel">
+  <meta property="og:description" content="Austin-based attorney offering governmental relations, strategic engagement, and legal counsel, with senior experience in Texas state government.">
+  <meta property="og:url" content="https://jordanjhale.com/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Jordan J. Hale | Governmental Relations &amp; Legal Counsel">
+  <meta name="twitter:description" content="Two decades of public-sector law and leadership, applied to your hardest government questions.">
+  <meta name="theme-color" content="#101a16">
+
+  <!-- Inline SVG Favicon: Circular JJH Monogram -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23101a16' stroke='%236fb28c' stroke-width='3'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='21' letter-spacing='1' fill='%236fb28c'%3EJJH%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Cormorant Garamond & Public Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Public+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       Design Tokens (Default Dark Forest-Green & Antique-Gold Theme)
+       ========================================================================== */
+    :root {
+      --bg: #101a16;
+      --surface: #16231d;
+      --text: #e8eeea;
+      --muted: #a3b1aa;
+      --green: #6fb28c;
+      --gold: #c9a45c;
+      --line: #2a3a33;
+      --on-green: #0e1713;
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      color-scheme: dark;
+    }
+
+    /* ==========================================================================
+       Base & Reset
+       ========================================================================== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: env(safe-area-inset-top, 0px);
+      background-color: var(--bg);
+    }
+
+    body {
+      margin: 0;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: var(--green);
+      text-underline-offset: 0.2em;
+      transition: color 0.18s ease, filter 0.18s ease;
+    }
+
+    a:hover {
+      filter: brightness(1.12);
+    }
+
+    a:focus-visible,
+    .btn:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    /* Accessible Skip Link */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.75rem;
+      z-index: 100;
+      background: var(--green);
+      color: var(--on-green);
+      padding: 0.6rem 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 2px;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+    }
+
+    /* ==========================================================================
+       Layout Container
+       ========================================================================== */
+    .wrap {
+      max-width: 62rem;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ==========================================================================
+       Top Navigation
+       ========================================================================== */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--line);
+      flex-wrap: wrap;
+    }
+
+    .mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      border: 2px solid var(--green);
+      border-radius: 50%;
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--green);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      flex-shrink: 0;
+    }
+
+    .mark:hover {
+      background-color: rgba(111, 178, 140, 0.1);
+      filter: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    nav ul a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      padding: 0.25rem 0;
+    }
+
+    nav ul a:hover {
+      color: var(--green);
+      filter: none;
+    }
+
+    /* ==========================================================================
+       Hero Section
+       ========================================================================== */
+    .hero {
+      padding: 5rem 0 4.5rem;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-weight: 600;
+      color: var(--green);
+      font-size: clamp(2.6rem, 9vw, 5.5rem);
+      line-height: 1;
+      letter-spacing: 0.14em;
+      margin: 0 0 1rem;
+      text-transform: uppercase;
+    }
+
+    .tag {
+      font-size: 0.85rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 500;
+      margin: 0;
+    }
+
+    .rule {
+      width: min(26rem, 70%);
+      height: 3px;
+      background-color: var(--gold);
+      margin: 1.5rem 0 2.25rem;
+      border: 0;
+    }
+
+    .lede {
+      font-family: var(--serif);
+      font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+      line-height: 1.3;
+      max-width: 40rem;
+      margin: 0 0 1.25rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .sub {
+      max-width: 38rem;
+      color: var(--muted);
+      margin: 0 0 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--green);
+      color: var(--on-green);
+      padding: 0.85rem 1.6rem;
+      border-radius: 2px;
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .btn:hover {
+      filter: brightness(1.08);
+    }
+
+    /* ==========================================================================
+       Sections
+       ========================================================================== */
+    section {
+      padding: 4rem 0;
+      border-top: 1px solid var(--line);
+    }
+
+    section.alt {
+      background-color: var(--surface);
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      color: var(--green);
+      margin: 0 0 0.5rem;
+      line-height: 1.15;
+    }
+
+    .intro {
+      color: var(--muted);
+      max-width: 38rem;
+      margin: 0 0 2.5rem;
+    }
+
+    /* ==========================================================================
+       Expertise Grid
+       ========================================================================== */
+    .exp {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+      gap: 0 3rem;
+    }
+
+    .exp div {
+      border-top: 2px solid var(--gold);
+      padding: 1rem 0 1.75rem;
+    }
+
+    .exp h3 {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .exp p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* ==========================================================================
+       Background Timeline
+       Scoped to direct children (.tl > li) so nested <ul> lists render clean bullets
+       ========================================================================== */
+    .tl {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-left: 2px solid var(--gold);
+    }
+
+    .tl > li {
+      position: relative;
+      padding: 0 0 2.25rem 1.75rem;
+    }
+
+    .tl > li:last-child {
+      padding-bottom: 0.5rem;
+    }
+
+    .tl > li::before {
+      content: "";
+      position: absolute;
+      left: -0.5rem;
+      top: 0.45rem;
+      width: 0.85rem;
+      height: 0.85rem;
+      border-radius: 50%;
+      background-color: var(--bg);
+      border: 2px solid var(--green);
+    }
+
+    .tl .when {
+      font-weight: 600;
+      color: var(--gold);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    .tl h3 {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 0.1rem 0 0.4rem;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .tl p {
+      margin: 0 0 0.5rem;
+      max-width: 44rem;
+    }
+
+    .tl ul {
+      list-style: disc;
+      margin: 0.5rem 0 0;
+      padding-left: 1.25rem;
+      color: var(--muted);
+      max-width: 44rem;
+    }
+
+    .tl ul li {
+      margin-bottom: 0.45rem;
+      padding-left: 0.2rem;
+    }
+
+    .tl ul li:last-child {
+      margin-bottom: 0;
+    }
+
+    .tl ul li::marker {
+      color: var(--gold);
+    }
+
+    /* ==========================================================================
+       Credentials Grid
+       ========================================================================== */
+    .cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: 2rem 3rem;
+      margin-top: 1.5rem;
+    }
+
+    .cols h3 {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin: 0 0 0.4rem;
+      color: var(--text);
+    }
+
+    .cols p {
+      margin: 0;
+    }
+
+    /* ==========================================================================
+       Contact Section
+       ========================================================================== */
+    .contact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      gap: 1.5rem 3rem;
+      margin: 2rem 0 2.25rem;
+    }
+
+    .contact dt {
+      font-weight: 600;
+      color: var(--gold);
+      font-size: 0.9rem;
+    }
+
+    .contact dd {
+      margin: 0.15rem 0 0;
+      font-size: 1.1rem;
+    }
+
+    address {
+      font-style: normal;
+    }
+
+    /* ==========================================================================
+       Footer
+       ========================================================================== */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2rem 0 3rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    footer p {
+      max-width: 46rem;
+      margin: 0 0 0.75rem;
+    }
+
+    footer p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* ==========================================================================
+       Accessibility & Responsive Adjustments
+       ========================================================================== */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      a {
+        transition: none;
+      }
+    }
+
+    @media (max-width: 40rem) {
+      .hero {
+        padding: 3rem 0;
+      }
+      nav ul {
+        gap: 1rem;
+      }
+      section {
+        padding: 3rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="mark" href="#top" aria-label="Jordan J. Hale, home">JJH</a>
+      <ul>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero" id="top">
+      <h1>Jordan J. Hale</h1>
+      <p class="tag">Governmental Relations &amp; Legal Counsel</p>
+      <hr class="rule">
+      <p class="lede">Two decades of public-sector law and leadership, applied to your hardest government questions.</p>
+      <p class="sub">I help organizations work with state government, from budgets and procurement to public information requests and emergency response, with the judgment of someone who has run those systems from the inside.</p>
+      <a class="btn" href="mailto:jordan@jordanjhale.com?subject=Inquiry%20from%20jordanjhale.com">Start a conversation</a>
+    </header>
+  </div>
+
+  <main id="main-content">
+    <section id="expertise" class="alt">
+      <div class="wrap">
+        <h2>Where I can help</h2>
+        <p class="intro">Experience built across the executive branch, a state attorney general’s office, the U.S. Senate, and the private sector.</p>
+        <div class="exp">
+          <div>
+            <h3>Strategic engagement</h3>
+            <p>Positioning your organization with government decision-makers, with a clear read on how policy and process actually move.</p>
+          </div>
+          <div>
+            <h3>Public information &amp; open records</h3>
+            <p>Counsel on public information law, including how requests are handled and what government and its partners must disclose.</p>
+          </div>
+          <div>
+            <h3>Budget oversight &amp; appropriations</h3>
+            <p>Understanding how funding is requested, authorized, and overseen, from the agency side and the leadership side.</p>
+          </div>
+          <div>
+            <h3>Procurement</h3>
+            <p>Guidance on government contracting and the rules that shape how public dollars are spent.</p>
+          </div>
+          <div>
+            <h3>Emergency management &amp; disaster response</h3>
+            <p>Support for organizations preparing for and responding to emergencies, at the state level and nationwide.</p>
+          </div>
+          <div>
+            <h3>Military &amp; defense liaison</h3>
+            <p>Experience coordinating between civilian state government and military leadership and preparedness efforts.</p>
+          </div>
+          <div>
+            <h3>Government administration</h3>
+            <p>Large-scale organizational management, including finance, human resources, technology, and compliance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="background">
+      <div class="wrap">
+        <h2>Background</h2>
+        <p class="intro">A career that moves from legal practice in government to executive leadership, and then to advising organizations on both.</p>
+        <ol class="tl">
+          <li>
+            <p class="when">2023 to 2026</p>
+            <h3>General Counsel &amp; Head of Strategic Engagement</h3>
+            <p>Served as chief legal officer and led strategic engagement for a firm supporting disaster response and emergency situations across Texas and nationwide.</p>
+          </li>
+          <li>
+            <p class="when">2015 to 2023</p>
+            <h3>Senior executive leadership, Texas Office of the Governor</h3>
+            <p>Rose from legal counsel to the office’s senior leadership team over eight years.</p>
+            <ul>
+              <li>As Deputy Chief of Staff, oversaw nearly 300 employees and an operating budget of up to $13 billion.</li>
+              <li>Took part in decisions on the state’s most pressing policy issues and emergencies.</li>
+              <li>Served as liaison to the state’s military leadership.</li>
+              <li>Oversaw divisions spanning military preparedness, economic development and tourism, disability affairs, and all administrative functions.</li>
+              <li>As Director of Administration, directed financial services, human resources, information technology, compliance and oversight, and support services.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="when">Earlier</p>
+            <h3>Assistant Attorney General, Texas Office of the Attorney General</h3>
+            <p>Worked in the Open Records Division, then the General Counsel Division, specializing in public information law and coordinating with 38 divisions across the agency.</p>
+          </li>
+          <li>
+            <p class="when">Earlier</p>
+            <h3>Legislative staff, United States Senate</h3>
+            <p>Worked in the U.S. Senate, building a foundation in federal legislative process.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="credentials" class="alt">
+      <div class="wrap">
+        <h2>Credentials</h2>
+        <div class="cols">
+          <div>
+            <h3>Licensure</h3>
+            <p>Licensed to practice law in the State of Texas since 2006.</p>
+          </div>
+          <div>
+            <h3>Education</h3>
+            <p>Juris Doctor, Southern Methodist University<br>Bachelor of Science, University of Missouri</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="intro">Tell me what you’re working on and I’ll let you know whether and how I can help.</p>
+        <dl class="contact">
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:jordan@jordanjhale.com">jordan@jordanjhale.com</a></dd>
+          </div>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+15129818248">(512) 981-8248</a></dd>
+          </div>
+          <div>
+            <dt>Office</dt>
+            <dd>
+              <address>500 W. 13th St.<br>Austin, TX 78701</address>
+            </dd>
+          </div>
+        </dl>
+        <a class="btn" href="mailto:jordan@jordanjhale.com?subject=Inquiry%20from%20jordanjhale.com">Email Jordan</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>This website provides general information about Jordan J. Hale’s background and services. It is not legal advice, and contacting her through this site does not create an attorney-client relationship. Do not send confidential information until an engagement has been confirmed.</p>
+      <p>Licensed to practice law in Texas. © 2026 Jordan J. Hale. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
